@@ -1,0 +1,156 @@
+{
+  "name": "Mark Smith",
+  "email": "mark.smith@gamma.com",
+  "role": "IT Contact",
+  "techs_assigned": [
+    "Peter Herring"
+  ],
+  "tickets": [
+    {
+      "ticket_id": "TCKT-005",
+      "assigned_tech": "Peter Herring",
+      "status": "Open",
+      "priority": "Medium",
+      "category": "Network",
+      "subcategory": "WiFi",
+      "created_at": "2025-10-14T09:30:00Z",
+      "updated_at": "2025-10-14T10:00:00Z",
+      "sla_due": "2025-10-14T13:30:00Z",
+      "notes": [
+        {
+          "author": "Peter Herring",
+          "timestamp": "2025-10-14T09:45:00Z",
+          "note": "WiFi connectivity issues reported."
+        }
+      ],
+      "linked_device_id": "DEV-005",
+      "linked_kb_id": "KB-005"
+    },
+    {
+      "ticket_id": "TCKT-006",
+      "assigned_tech": "Peter Herring",
+      "status": "Closed",
+      "priority": "Low",
+      "category": "Software",
+      "subcategory": "Email",
+      "created_at": "2025-10-12T10:30:00Z",
+      "updated_at": "2025-10-13T11:00:00Z",
+      "sla_due": "2025-10-13T15:00:00Z",
+      "notes": [],
+      "linked_device_id": "DEV-006",
+      "linked_kb_id": "KB-006"
+    }
+  ],
+  "devices": [
+    {
+      "device_id": "DEV-005",
+      "device_name": "GAMMA-LAPTOP-01",
+      "os": "Windows 11 Pro",
+      "last_patch_date": "2025-10-12",
+      "compliance_status": "Compliant",
+      "online_status": "Online",
+      "risky": false,
+      "assigned_tech": "Peter Herring"
+    },
+    {
+      "device_id": "DEV-006",
+      "device_name": "GAMMA-LAPTOP-02",
+      "os": "Windows 10 Pro",
+      "last_patch_date": "2025-09-30",
+      "compliance_status": "Compliant",
+      "online_status": "Offline",
+      "risky": false,
+      "assigned_tech": "Peter Herring"
+    }
+  ],
+  "users": [
+    {
+      "user_id": "USR-005",
+      "username": "mike.white",
+      "email": "mike.white@gamma.com",
+      "role": "End User",
+      "last_login": "2025-10-14T07:00:00Z",
+      "risk_score": 30,
+      "risky_behaviors": []
+    },
+    {
+      "user_id": "USR-006",
+      "username": "sara.black",
+      "email": "sara.black@gamma.com",
+      "role": "IT Admin",
+      "last_login": "2025-10-13T10:00:00Z",
+      "risk_score": 12,
+      "risky_behaviors": []
+    }
+  ],
+  "kb_articles": [
+    {
+      "kb_id": "KB-005",
+      "title": "WiFi Troubleshooting",
+      "category": "Network",
+      "tags": [
+        "wifi",
+        "connectivity"
+      ],
+      "content": "Step 1: ... Step 2: ...",
+      "related_tickets": [
+        "TCKT-005"
+      ],
+      "last_updated": "2025-09-08",
+      "author": "IT Admin"
+    },
+    {
+      "kb_id": "KB-006",
+      "title": "Email Issue Resolution",
+      "category": "Software",
+      "tags": [
+        "email",
+        "office365"
+      ],
+      "content": "Step 1: ... Step 2: ...",
+      "related_tickets": [
+        "TCKT-006"
+      ],
+      "last_updated": "2025-09-20",
+      "author": "IT Admin"
+    }
+  ],
+  "alerts": [
+    {
+      "alert_id": "ALRT-003",
+      "device_id": "DEV-006",
+      "type": "Patch Missing",
+      "severity": "Medium",
+      "description": "Optional security patch missing",
+      "created_at": "2025-10-14T08:00:00Z",
+      "resolved": false
+    }
+  ],
+  "contracts": [
+    {
+      "contract_id": "CON-003",
+      "description": "Standard MSP Agreement",
+      "start_date": "2025-03-01",
+      "end_date": "2025-12-31",
+      "license_count": {
+        "Office365": 30,
+        "Co-Pilot": 2,
+        "Ninja RMM": 10
+      },
+      "renewal_date": "2025-12-01"
+    }
+  ],
+  "opportunities": [
+    {
+      "opp_id": "OPP-003",
+      "title": "Add Co-Pilot License",
+      "description": "Client requested an additional AI license",
+      "status": "Pending",
+      "requested_by": "mark.smith@gamma.com",
+      "assigned_tech": "Peter Herring",
+      "created_at": "2025-10-14T09:00:00Z",
+      "expected_close_date": "2025-10-22",
+      "linked_contract_id": "CON-003"
+    }
+  ]
+}

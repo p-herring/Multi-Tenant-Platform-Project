@@ -1,0 +1,43 @@
+Folder PATH listing
+Volume serial number is 6055-F39E
+C:.
+¦   folder_structure.txt
+¦   
++---00_Documents
+¦   +---Architecture
+¦   +---CheatSheets
+¦   ¦       Multi Tenant Portal Cheatsheet.docx
+¦   ¦       Multi Tenant Portal Cheatsheet.pdf
+¦   ¦       multi_tenant_portal_cheatsheet.md
+¦   ¦       
+¦   +---MeetingNotes
+¦   +---Roadmap
+¦   +---Specs
++---01_Backend
+¦   +---api_handlers
+¦   ¦   +---connectwise
+¦   ¦   +---it_glue
+¦   ¦   +---m365
+¦   ¦   +---ninja_rmm
+¦   ¦   +---normalization
+¦   ¦   +---prtg
+¦   ¦   +---sales
+¦   +---auth_rba
+¦   +---background_jobs
+¦   +---normalization
++---02_Frontend
+¦   +---client_portal
+¦   +---technician_portal
++---03_Database
+¦   +---mocks
+¦   +---schema
++---04_Chatbot
+¦   +---copilot
+¦   +---training_data
++---05_Tests
+¦   +---integration_tests
+¦   +---mock_data_tests
+¦   +---unit_tests
++---06_Deployment
+    +---docker
+    +---k8s

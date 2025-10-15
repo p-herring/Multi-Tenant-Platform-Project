@@ -1,0 +1,59 @@
+{
+"name": "Jane Roe",
+"email": "jane.roe@beta.com",
+"role": "IT Contact",
+"techs_assigned": ["Peter Herring"],
+"tickets": [
+{
+"ticket_id": "TCKT-003",
+"assigned_tech": "Peter Herring",
+"status": "Open",
+"priority": "Critical",
+"category": "Security",
+"subcategory": "Firewall",
+"created_at": "2025-10-14T09:00:00Z",
+"updated_at": "2025-10-14T09:30:00Z",
+"sla_due": "2025-10-14T13:00:00Z",
+"notes": [
+{"author": "Peter Herring", "timestamp": "2025-10-14T09:15:00Z", "note": "Firewall rules not updating."}
+],
+"linked_device_id": "DEV-003",
+"linked_kb_id": "KB-003"
+},
+{
+"ticket_id": "TCKT-004",
+"assigned_tech": "Peter Herring",
+"status": "In Progress",
+"priority": "Medium",
+"category": "Software",
+"subcategory": "Office365",
+"created_at": "2025-10-13T11:00:00Z",
+"updated_at": "2025-10-14T07:30:00Z",
+"sla_due": "2025-10-14T12:00:00Z",
+"notes": [],
+"linked_device_id": "DEV-004",
+"linked_kb_id": "KB-004"
+}
+],
+"devices": [
+{"device_id": "DEV-003", "device_name": "BETA-LAPTOP-01", "os": "Windows 11 Pro", "last_patch_date": "2025-10-11", "compliance_status": "Compliant", "online_status": "Online", "risky": false, "assigned_tech": "Peter Herring"},
+{"device_id": "DEV-004", "device_name": "BETA-LAPTOP-02", "os": "Windows 10 Pro", "last_patch_date": "2025-09-25", "compliance_status": "Non-Compliant", "online_status": "Offline", "risky": true, "assigned_tech": "Peter Herring"}
+],
+"users": [
+{"user_id": "USR-003", "username": "alice.jones", "email": "alice.jones@beta.com", "role": "End User", "last_login": "2025-10-14T06:45:00Z", "risk_score": 60, "risky_behaviors": ["External login"]},
+{"user_id": "USR-004", "username": "bob.brown", "email": "bob.brown@beta.com", "role": "IT Admin", "last_login": "2025-10-13T09:00:00Z", "risk_score": 10, "risky_behaviors": []}
+],
+"kb_articles": [
+{"kb_id": "KB-003", "title": "Firewall Rule Update", "category": "Security", "tags": ["firewall", "rules"], "content": "Step 1: ... Step 2: ...", "related_tickets": ["TCKT-003"], "last_updated": "2025-09-05", "author": "IT Admin"},
+{"kb_id": "KB-004", "title": "Office 365 Troubleshooting", "category": "Software", "tags": ["o365", "troubleshoot"], "content": "Step 1: ... Step 2: ...", "related_tickets": ["TCKT-004"], "last_updated": "2025-09-18", "author": "IT Admin"}
+],
+"alerts": [
+{"alert_id": "ALRT-002", "device_id": "DEV-004", "type": "Patch Missing", "severity": "High", "description": "Critical security patch missing", "created_at": "2025-10-14T07:15:00Z", "resolved": false}
+],
+"contracts": [
+{"contract_id": "CON-002", "description": "Standard MSP Agreement", "start_date": "2025-02-01", "end_date": "2025-12-31", "license_count": {"Office365": 40, "Co-Pilot": 3, "Ninja RMM": 15}, "renewal_date": "2025-12-01"}
+],
+"opportunities": [
+{"opp_id": "OPP-002", "title": "Upgrade Co-Pilot Licenses", "description": "Client requested 5 more AI licenses", "status": "Pending", "requested_by": "jane.roe@beta.com", "assigned_tech": "Peter Herring", "created_at": "2025-10-14T08:45:00Z", "expected_close_date": "2025-10-21", "linked_contract_id": "CON-002"}
+]
+}
